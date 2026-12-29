@@ -5,8 +5,6 @@
 
 I build internal tools for companies, from the database to the screen: approvals, dashboards, field apps that work offline, and AI where it saves someone real typing.
 
-Most of my work lives in private repositories. Here I'm rebuilding its ideas as small demos, with new code and invented companies and data.
-
 <p>
   <a href="https://www.linkedin.com/in/juandavidurbina/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
   <a href="mailto:juanchitourbinaalmeyda@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-gmail-dark.svg"><img src="assets/link-gmail-light.svg" height="44" alt="juanchitourbinaalmeyda@gmail.com"></picture></a>
