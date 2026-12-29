@@ -32,13 +32,13 @@ function drawingSet(x, y, gap) {
       const face = built
         ? `<rect width="${W}" height="${H}" rx="3" fill="${fill}"/><g stroke="#fff" stroke-width="2.5">${plan}</g>`
         : `<rect width="${W}" height="${H}" rx="3" fill="${DEEP.fill}" fill-opacity=".82" stroke="${line}" stroke-width="1.5" stroke-dasharray="7 5"/><g stroke="${line}" stroke-opacity=".55" stroke-width="1.5">${plan}</g>`;
-      return `<g class="s s${i}"><path d="M${right + 6} ${corner}H${right + 34}" stroke="#fff" stroke-opacity=".35"/>${text(code, { x: right + 42, y: corner + 4.5, size: 13, voice: 'mono', fill: built ? DEEP.on : DEEP.soft })}<g transform="matrix(${KX} ${KY} ${-KX} ${KY} ${x} ${top})">${face}</g></g>`;
+      return `<g class="s s${i}"><g class="k"><path d="M${right + 6} ${corner}H${right + 34}" stroke="#fff" stroke-opacity=".35"/>${text(code, { x: right + 42, y: corner + 4.5, size: 13, voice: 'mono', fill: built ? DEEP.on : DEEP.soft })}</g><g transform="matrix(${KX} ${KY} ${-KX} ${KY} ${x} ${top})">${face}</g></g>`;
     })
     .join('');
 }
 
 /** The sheets start stacked on the middle one and settle into place, once. */
-const motion = (gap) => `@media (prefers-reduced-motion:no-preference){.s{animation:open 1.1s cubic-bezier(.16,1,.3,1) .25s backwards}${SET.map((_, i) => `.s${i}{--from:${(2 - i) * gap}px}`).join('')}@keyframes open{from{transform:translateY(var(--from))}}}`;
+const motion = (gap) => `@media (prefers-reduced-motion:no-preference){.s{animation:open 1.1s cubic-bezier(.16,1,.3,1) .25s backwards}${SET.map((_, i) => `.s${i}{--from:${(2 - i) * gap}px}`).join('')}@keyframes open{from{transform:translateY(var(--from))}}.k{animation:show .5s ease-out .7s backwards}@keyframes show{from{opacity:0}}}`;
 
 function titleBlock(x, y, cells) {
   const w = 84;
