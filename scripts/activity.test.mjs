@@ -10,7 +10,7 @@ const github = (routes) => async (path) => routes[path.split('?')[0]] ?? { statu
 const mine = { author: { login: 'JuanDavidUrbinaAlmeyda' }, commit: { author: { email: 'x@example.com' } } };
 const bot = { author: { login: 'github-actions[bot]' }, commit: { author: { email: 'bot@example.com' } } };
 const repo = (name, extra = {}) => ({ name, fork: false, ...extra });
-const FEATURED = ['plano-design-system', 'travel-expenses-ai', 'kpi-portal'];
+const FEATURED = ['plano-design-system', 'travel-expenses-ai', 'kpi-portal', 'field-timesheets'];
 const routes = {
   '/users/JuanDavidUrbinaAlmeyda/repos': { status: 200, body: [...FEATURED.map((name) => repo(name)), repo('a-fork', { fork: true }), repo('JuanDavidUrbinaAlmeyda')] },
   ...Object.fromEntries(FEATURED.flatMap((name) => [
@@ -27,7 +27,7 @@ test('shares add up to 100 and small languages are grouped', () => {
 
 test('counts own commits, without forks, bots or this repository', async () => {
   const data = await collect(github(routes));
-  assert.deepEqual(data, { languages: { TypeScript: 240, Python: 60 }, commits: 3, repos: 3 });
+  assert.deepEqual(data, { languages: { TypeScript: 320, Python: 80 }, commits: 4, repos: 4 });
 });
 
 test('keeps the last drawing while a featured repository is private', async () => {
@@ -42,7 +42,7 @@ test('an error from GitHub stops the run instead of drawing zeros', async () => 
 
 test('an empty repository counts as zero commits', async () => {
   const empty = { ...routes, '/repos/JuanDavidUrbinaAlmeyda/kpi-portal/commits': { status: 409, body: {} } };
-  assert.equal((await collect(github(empty))).commits, 2);
+  assert.equal((await collect(github(empty))).commits, 3);
 });
 
 test('the drawing leaves out a sentence about zero commits', () => {

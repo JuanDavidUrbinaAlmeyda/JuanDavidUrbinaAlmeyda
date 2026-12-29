@@ -5,7 +5,7 @@ import { measure, MODES, sheet, text } from './draw.mjs';
 
 const USER = 'JuanDavidUrbinaAlmeyda';
 const EMAIL = 'jurbina148@unab.edu.co';
-const FEATURED = ['plano-design-system', 'travel-expenses-ai', 'kpi-portal'];
+const FEATURED = ['plano-design-system', 'travel-expenses-ai', 'kpi-portal', 'field-timesheets'];
 
 /** The accents of the five Plano themes. A language keeps its color, whatever its place. */
 const COLORS = {

@@ -13,7 +13,10 @@ const SET = [
     code: 'KP-02', built: true, fill: '#2450ab',
     plan: '<path d="M16 104V72H30V104M40 104V54H54V104M64 104V62H78V104M88 104V34H102V104" fill="#fff" fill-opacity=".9" stroke="none"/><circle cx="138" cy="40" r="18" stroke-opacity=".35" stroke-width="7"/><path d="M138 22A18 18 0 1 1 120 40" stroke="#ff9a6b" stroke-width="7"/><path d="M118 82H162M118 96H148"/>',
   },
-  { code: 'FT-03', line: '#f3a677', plan: '<path d="M14 16H162V104H14ZM14 38H162M14 60H162M14 82H162M58 16V104M93 16V104M128 16V104"/>' },
+  {
+    code: 'FT-03', built: true, fill: '#8f4a08',
+    plan: '<path d="M14 14V106M57 14V106M100 14V106M143 14V106" stroke-opacity=".35" stroke-width="1.5"/><path d="M26 18H132V34H26ZM26 41H90V57H26ZM38 64H132V80H38Z" fill="#fff" fill-opacity=".9" stroke="none"/><path d="M26 87H150V103H26Z" fill="#ffc266" stroke="none"/><path d="M91 41H142V57H91Z" stroke-dasharray="5 4"/>',
+  },
   { code: 'VA-04', line: '#f795af', plan: '<circle cx="88" cy="60" r="42"/><path d="M64 52V68M76 42V78M88 32V88M100 42V78M112 52V68"/>' },
   { code: 'PF-05', line: '#b4c5d3', plan: '<path d="M14 16H162V62H14ZM14 76H56V104H14ZM67 76H109V104H67ZM120 76H162V104H120Z"/>' },
 ];
@@ -47,8 +50,8 @@ function titleBlock(x, y, cells) {
     .join('')}`;
 }
 
-const TITLE = 'Juan David Urbina. Full stack developer and systems engineer. A set of five drawings, one per demo: two are built and three come next.';
-const CELLS = [['Demos', '5'], ['Built', '2'], ['Next', '3']];
+const TITLE = 'Juan David Urbina. Full stack developer and systems engineer. A set of five drawings, one per demo: three are built and two come next.';
+const CELLS = [['Demos', '5'], ['Built', '3'], ['Next', '2']];
 
 function cover({ width, height, axes, name, lead, block, set, gap }) {
   const body = `<rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="16" fill="${DEEP.fill}"/><clipPath id="c"><rect width="${width}" height="${height}" rx="16"/></clipPath><g clip-path="url(#c)">${drafting(width, height, axes)}</g><rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="15.5" stroke="${DEEP.edge}"/>

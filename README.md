@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/cover-narrow.svg">
-    <img src="assets/cover.svg" width="100%" alt="Juan David Urbina, full stack developer and systems engineer. A set of five drawings, one per demo: two are built and three come next.">
+    <img src="assets/cover.svg" width="100%" alt="Juan David Urbina, full stack developer and systems engineer. A set of five drawings, one per demo: three are built and two come next.">
   </picture>
 </p>
 
@@ -34,6 +34,15 @@ I build internal tools for companies, from the database to the screen: approvals
 </p>
 
 <p>
+  <a href="https://github.com/JuanDavidUrbinaAlmeyda/field-timesheets">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/field-timesheets-narrow.webp">
+      <img src="assets/field-timesheets.webp" width="100%" alt="Field timesheets: a crew’s hours survive a dead signal, and nobody’s correction gets overwritten. React, Dexie, Fastify, PostgreSQL.">
+    </picture>
+  </a>
+</p>
+
+<p>
   <a href="https://github.com/JuanDavidUrbinaAlmeyda/plano-design-system">
     <picture>
       <source media="(max-width: 600px)" srcset="assets/plano-narrow.webp">
@@ -42,7 +51,7 @@ I build internal tools for companies, from the database to the screen: approvals
   </a>
 </p>
 
-Next on the board: field timesheets that work offline, a desktop voice assistant and a portfolio site.
+Next on the board: a desktop voice assistant and a portfolio site.
 
 ## Stack
 
